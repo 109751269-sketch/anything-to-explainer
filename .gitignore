@@ -1,0 +1,10 @@
+node_modules/
+build*/
+build_one/
+renders/
+fin_frames/
+stills/
+public/assets/*/audio.wav
+public/assets/*/*.mp4
+public/assets/*/*.png
+audio/cache/
